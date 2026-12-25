@@ -6,7 +6,7 @@
 
 [![Test and publish](https://github.com/rbbtz/four-tries/actions/workflows/deploy.yml/badge.svg)](https://github.com/rbbtz/four-tries/actions/workflows/deploy.yml)
 
-![Rows of green, orange and hollow dots under the headline Right once is not right every time](public/screenshot.png)
+![Rows of green, coral and hollow dots under the headline Right once is not right every time](public/screenshot.png)
 
 ## The problem
 
@@ -16,7 +16,7 @@ Most scores report how often an agent is right on a single try. A team deciding 
 
 ## What it does
 
-- **The staircase:** 97 bank jobs, four tries each, sorted from always right to never right. The orange ones in the middle are the trap.
+- **The staircase:** 97 bank jobs, four tries each, sorted from always right to never right. The coral ones in the middle are the trap.
 - **Four tries side by side:** pick a job and compare what happened, step by step, with a plain reason for each failure.
 - **The full call:** read the conversation for any try.
 - **Nine models:** switch between them and watch the staircase move.
@@ -55,7 +55,9 @@ Most scores report how often an agent is right on a single try. A team deciding 
 
 ## How the design works
 
-Everything is a dot. Filled means right and hollow means wrong. Four dots make a job, and 97 jobs make a staircase. Orange marks the jobs that work sometimes, because those are the ones that pass a demo and fail a customer.
+Everything is a dot. Filled means right and hollow means wrong. Four dots make a job, and 97 jobs make a staircase. Coral marks the jobs that work sometimes, because those are the ones that pass a demo and fail a customer.
+
+The colors come from one set in _A Dictionary of Color Combinations_, which Sanzo Wada began in the 1930s. Every project of mine uses the same set.
 
 ## How it works
 

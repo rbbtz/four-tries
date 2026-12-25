@@ -13,10 +13,10 @@
   size-adjust: 101%;
 }
 :root {
-  --page: #cfc2ff;
-  --pale: #e9e3ff;
-  --sure: #00523b;
-  --hot: #e23000;
+  --page: #a5c8d1;
+  --pale: #dbe9ed;
+  --sure: #437742;
+  --hot: #f48067;
   --pad: clamp(20px, 3vw, 48px);
 }
 * {
@@ -25,7 +25,7 @@
 body {
   margin: 0;
   background: var(--page);
-  color: #000;
+  color: #253122;
   font:
     450 17px / 1.5 "Onest Variable",
     "Onest Backup",
@@ -60,7 +60,7 @@ button {
   text-align: left;
 }
 :focus-visible {
-  outline: 3px solid #000;
+  outline: 3px solid #253122;
   outline-offset: 2px;
 }
 h1,
@@ -213,19 +213,19 @@ section {
   background: #fff;
 }
 .tape button[aria-checked="true"] {
-  background: #000;
+  background: #253122;
 }
 .tape button:hover .no {
-  box-shadow: inset 0 0 0 2px #000;
+  box-shadow: inset 0 0 0 2px #253122;
 }
 .tape button[aria-checked="true"] .no {
   box-shadow: inset 0 0 0 2px #fff;
 }
 .every button[aria-checked="true"] .yes {
-  background: #2fd29d;
+  background: #9cc48f;
 }
 .some button[aria-checked="true"] .yes {
-  background: #ff5a2e;
+  background: #f48067;
 }
 .seen {
   flex-basis: 100%;
@@ -310,18 +310,18 @@ section {
   margin-left: 0;
 }
 .lanes .c {
-  background-color: #8a6cff;
+  background-color: #437742;
 }
 .lanes .a {
-  background-color: #000;
+  background-color: #253122;
 }
 .lanes .s {
-  background-color: #767676;
+  background-color: #55604f;
   height: 5px;
 }
 .lanes .t,
 .lanes .u {
-  background-color: #000;
+  background-color: #253122;
   height: 34px;
 }
 .key .t {
@@ -366,7 +366,7 @@ tbody tr {
   border-top: 2px solid var(--pale);
 }
 td.no {
-  color: #b82700;
+  color: #a63a22;
   font-weight: 750;
 }
 .talk {
@@ -394,7 +394,7 @@ td.no {
   background: var(--page);
 }
 .talk .a {
-  background: #eee;
+  background: #edefe8;
   justify-self: end;
 }
 .talk .s,
@@ -409,7 +409,7 @@ td.no {
 }
 .talk .t,
 .talk .u {
-  background: #000;
+  background: #253122;
   color: #fff;
   padding: 8px 18px;
 }
@@ -420,7 +420,7 @@ td.no {
   box-shadow: none;
 }
 .talk .end.no {
-  background: #c22900;
+  background: #a63a22;
 }
 .talk .end.yes {
   background: var(--sure);
@@ -497,18 +497,18 @@ td.no {
   color: #fff;
 }
 .hand .some {
-  background: #cf2c00;
+  background: #a63a22;
   color: #fff;
 }
 .hand .never {
   background: #fff;
 }
 .hand button:hover {
-  outline: 3px solid #000;
+  outline: 3px solid #253122;
 }
 
 .fails {
-  background: #c22900;
+  background: #a63a22;
   color: #fff;
   display: grid;
   grid-template-columns: 1fr 1fr;
